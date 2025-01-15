@@ -1,3 +1,4 @@
 ER-диаграмма связей и ассоциаций базы данных проекта.
 
-![the-guru-project drawio](https://github.com/user-attachments/assets/a6046e91-0250-49f2-960a-b9b15a600273)
+![image](https://github.com/user-attachments/assets/4c7353ff-2506-45bb-af3d-ffe5ea9922e8)
+
