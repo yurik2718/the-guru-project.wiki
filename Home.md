@@ -1,5 +1,5 @@
 ER-диаграмма связей и ассоциаций базы данных проекта.
 
 
+![1](https://github.com/user-attachments/assets/317ae219-9ae1-46b7-87d8-1c44f045b80a)
 
-![1](https://github.com/user-attachments/assets/151a0243-4629-40cc-b0df-0c6b39ce56ff)
