@@ -1,4 +1,3 @@
 ER-диаграмма связей и ассоциаций базы данных проекта.
 
-
-![erd (2)](https://github.com/user-attachments/assets/563846cb-4e73-47c0-be1c-ebe6f5fd483c)
+![Untitled (1)](https://github.com/user-attachments/assets/fdd4f112-49f9-42aa-b83a-3f73bfa4635d)
